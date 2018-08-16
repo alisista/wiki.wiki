@@ -9,6 +9,7 @@ Products
 + [裏ALIS](https://alis.ocrybit.com/crypto/)
 + [ALIS SEARCH](https://www.alisista.com/)
 + [ALIS Node.js API Client](https://github.com/alisista/alis)
++ [Crypto price bot for Discord](https://github.com/gaxiiiiiiiiiiii/discord_bot)
 
 
 Weekly Report(Japanese)
