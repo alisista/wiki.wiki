@@ -4,7 +4,7 @@ a collection of information about the ALIS Supporters Hacker Club.
 Communication
 =================
 
-+ [Discord for ALIS Supporters Hacker Club]https://discordapp.com/invite/TyKbbrT
++ [Discord for ALIS Supporters Hacker Club](https://discordapp.com/invite/TyKbbrT)
 
 Products
 =================
