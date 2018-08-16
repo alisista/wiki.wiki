@@ -5,9 +5,9 @@ a collection of information about the ALIS Supporters Hacker Club.
 Products
 =================
 
-+ [ALIS過去記事マイナー](https://alis.ocrybit.com/) by @ocrybit
-+ [裏ALIS](https://alis.ocrybit.com/crypto/) by @ocrybit
-+ [ALIS SEARCH](https://www.alisista.com/) by @hoosan
++ [ALIS過去記事マイナー](https://alis.ocrybit.com/) by [@ocrybit](https://github.com/ocrybit)
++ [裏ALIS](https://alis.ocrybit.com/crypto/) by [@ocrybit](https://github.com/ocrybit)
++ [ALIS SEARCH](https://www.alisista.com/) by [@hoosan](https://github.com/hoosan)
 
 
 Weekly Report(Japanese)
