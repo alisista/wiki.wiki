@@ -1,4 +1,5 @@
-Welcome to the ALIS Supporters Hacker Club wiki, a collection of information about the ALIS Supporters Hacker Club. 
+Welcome to the ALIS Supporters Hacker Club wiki,
+a collection of information about the ALIS Supporters Hacker Club. 
 
 Weekly Report(Japanese)
 =================
