@@ -9,8 +9,8 @@ Communication
 Products
 =================
 
-+ [ALIS過去記事マイナー](https://alis.ocrybit.com/)
-+ [裏ALIS](https://alis.ocrybit.com/crypto/)
++ [Miner for ALIS past articles](https://alis.ocrybit.com/)
++ [Another ALIS (extract crypto articles from ALIS)](https://alis.ocrybit.com/crypto/)
 + [ALIS SEARCH](https://www.alisista.com/)
 + [ALIS Node.js API Client](https://github.com/alisista/alis)
 + [Crypto price bot for Discord](https://github.com/gaxiiiiiiiiiiii/discord_bot)
