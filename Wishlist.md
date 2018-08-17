@@ -4,4 +4,4 @@ Wishlist
 =================
 
 + Post article to ALIS with HTML
-    + a,b,h2,img tags cannot copy & paste in ALIS
+    + a,b,h2,img tags cannot copy & paste in ALIS, so it is better to create HTML post function in Another ALIS.
