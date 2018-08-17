@@ -4,5 +4,5 @@ Wishlist
 =================
 
 + Post article to ALIS with HTML
-    + a,b,h2,img tags cannot copy & paste in ALIS, so it is better to create HTML post function in Crypto Only ALIS(Another ALIS).
+    + a,b,h2,img tags cannot copy & paste in ALIS, so it is better to create HTML post function in Crypto Only ALIS.
 + Twitter ALIS tipbot
