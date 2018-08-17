@@ -19,4 +19,4 @@ Products
 Weekly Report
 =================
 
-https://github.com/alisista/wiki/wiki/ALIS-Supporters-Hacker-Club-Wiki
+https://github.com/alisista/wiki/wiki/Weekly-Report
