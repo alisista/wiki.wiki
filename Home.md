@@ -10,7 +10,7 @@ Products
 =================
 
 + [Miner for past articles in ALIS](https://alis.ocrybit.com/)
-+ [Another ALIS (extract crypto articles from ALIS)](https://alis.ocrybit.com/crypto/)
++ [Crypto Only ALIS(Another ALIS/extract crypto articles from ALIS)](https://alis.ocrybit.com/crypto/)
 + [ALIS SEARCH](https://www.alisista.com/)
 + [ALIS Node.js API Client](https://github.com/alisista/alis)
 + [Crypto price bot for Discord](https://github.com/gaxiiiiiiiiiiii/discord_bot)
